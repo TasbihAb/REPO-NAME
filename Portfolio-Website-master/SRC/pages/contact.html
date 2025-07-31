@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact - Tasbih Abboud</title>
+    <link rel="stylesheet" type="text/css" href="../style/style.css">
+    <link rel="icon" href="/Assets/favicons/favicon.png" type="image/png" sizes="32x32">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="../../index.html" class="logo">
+                <span class="logo-text">Tasbih Abboud</span>
+            </a>
+
+            <nav class="navbar">
+                <a href="../../index.html">Home</a>
+                <a href="./skills.html">Skills</a>
+                <a href="./education.html">Education</a>
+                <a href="./projects.html">Projects</a>
+                <a href="./career.html">Career</a>
+                <a href="./contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="./contact.html" class="cta-button">
+                    <i class="fas fa-envelope"></i>
+                    Contact Me
+                </a>
+                <button class="mobile-menu-toggle" id="menu-icon-js">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Let's discuss your next project, SAP implementation needs, or any professional opportunities</p>
+                </div>
+
+                <div class="contact-content">
+                    <!-- Contact Information -->
+                    <div class="contact-info-section">
+                        <h3>Contact Information</h3>
+                        <div class="contact-cards">
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>LinkedIn</h4>
+                                    <p>Connect with me professionally</p>
+                                    <a href="https://www.linkedin.com/in/tasbih-abboud" target="_blank" class="contact-link">
+                                        tasbih-abboud
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fa-brands fa-github"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>GitHub</h4>
+                                    <p>View my code repositories</p>
+                                    <a href="https://github.com/tasbih-abboud" target="_blank" class="contact-link">
+                                        tasbih-abboud
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <p>Send me a direct message</p>
+                                    <a href="mailto:Tasbih.ab274@gmail.com" class="contact-link">
+                                        Tasbih.ab274@gmail.com
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Phone</h4>
+                                    <p>Call me directly</p>
+                                    <a href="tel:0503966177" class="contact-link">
+                                        050-396-6177
+                                        <i class="fas fa-phone"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card">
+                                <div class="contact-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Location</h4>
+                                    <p>Based in Israel</p>
+                                    <span class="contact-text">Israel</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-section">
+                        <h3>Send Me a Message</h3>
+                        <div class="contact-form-card">
+                            <form id="contactForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="name">Full Name *</label>
+                                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="subject">Subject *</label>
+                                    <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message">Message *</label>
+                                    <textarea id="message" name="message" placeholder="Tell me about your project or inquiry..." rows="6" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="submit-button">
+                                    <span>Send Message</span>
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Contact -->
+                <div class="quick-contact-section">
+                    <h3>Quick Contact Options</h3>
+                    <div class="quick-contact-grid">
+                        <div class="quick-contact-card">
+                            <div class="quick-contact-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h4>Job Opportunities</h4>
+                            <p>Interested in SAP implementation or software testing roles</p>
+                            <a href="mailto:Tasbih.ab274@gmail.com?subject=Job Opportunity" class="quick-contact-link">
+                                Send Inquiry
+                            </a>
+                        </div>
+                        
+                        <div class="quick-contact-card">
+                            <div class="quick-contact-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h4>Project Collaboration</h4>
+                            <p>Looking for SAP implementation or development partners</p>
+                            <a href="mailto:Tasbih.ab274@gmail.com?subject=Project Collaboration" class="quick-contact-link">
+                                Start Discussion
+                            </a>
+                        </div>
+                        
+                        <div class="quick-contact-card">
+                            <div class="quick-contact-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <h4>General Inquiry</h4>
+                            <p>Have questions about my work or experience</p>
+                            <a href="mailto:Tasbih.ab274@gmail.com?subject=General Inquiry" class="quick-contact-link">
+                                Ask Question
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Message Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-modal-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+            <button class="close-modal-btn" onclick="closeSuccessModal()">
+                <span>Close</span>
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Tasbih Abboud</h3>
+                    <p>SAP Implementation Specialist & Software Developer</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Navigation</h4>
+                        <a href="../../index.html">Home</a>
+                        <a href="./skills.html">Skills</a>
+                        <a href="./education.html">Education</a>
+                        <a href="./projects.html">Projects</a>
+                        <a href="./career.html">Career</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <a href="https://www.linkedin.com/in/tasbih-abboud" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/tasbih-abboud" target="_blank">GitHub</a>
+                        <a href="mailto:Tasbih.ab274@gmail.com">Email</a>
+                        <a href="tel:0503966177">Phone</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tasbih Abboud. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="../script/script.js"></script>
+    <script>
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show success modal
+            document.getElementById('successModal').style.display = 'flex';
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Close success modal
+        function closeSuccessModal() {
+            document.getElementById('successModal').style.display = 'none';
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('successModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                this.style.display = 'none';
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.getElementById('successModal').style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>
